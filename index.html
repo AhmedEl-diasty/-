@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دماغيتو شورتس - Dmaghito Shorts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Tajawal', sans-serif;
+        background-color: #0a0a0a;
+        color: #ffffff;
+      }
+      .glow-orange {
+        box-shadow: 0 0 15px rgba(255, 102, 0, 0.4);
+      }
+      .glow-orange-focus:focus {
+        box-shadow: 0 0 20px rgba(255, 102, 0, 0.6);
+        border-color: #ff6600 !important;
+      }
+      .text-glow {
+        text-shadow: 0 0 10px rgba(255, 102, 0, 0.5);
+      }
+      
+      /* تأثير النبض المضيء المخصص */
+      @keyframes pulse-intense {
+        0%, 100% { box-shadow: 0 0 20px rgba(255, 102, 0, 0.6); transform: scale(1); }
+        50% { box-shadow: 0 0 35px rgba(255, 102, 0, 0.9); transform: scale(1.05); }
+      }
+      .animate-pulse-glow {
+        animation: pulse-intense 2s infinite ease-in-out;
+      }
+
+      /* تأثير اللمعان المتحرك */
+      .shimmer-sweep {
+        position: relative;
+        overflow: hidden;
+      }
+      .shimmer-sweep::after {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(
+          to bottom right,
+          rgba(255, 255, 255, 0) 0%,
+          rgba(255, 255, 255, 0) 40%,
+          rgba(255, 255, 255, 0.4) 50%,
+          rgba(255, 255, 255, 0) 60%,
+          rgba(255, 255, 255, 0) 100%
+        );
+        transform: rotate(45deg);
+        animation: shimmer 3s infinite;
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-150%) rotate(45deg); }
+        100% { transform: translateX(150%) rotate(45deg); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
